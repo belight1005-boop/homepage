@@ -6,9 +6,4 @@
 | 파일 이름 | 들어가는 곳 | 노션 원본 |
 |---|---|---|
 | hero.jpg | 홈 맨 위 큰 사진 | 맨 위 대표 사진 (IMG_2449) |
-| project-spagarden.jpg | 스파가든 디퓨저 | 프로젝트 > 스파가든 첫 사진 |
-| project-musical.jpg | 사랑의 불시착 캔들 | 프로젝트 > 사랑의 불시착 |
-| project-naju.jpg | 나주석등 캔들 | 프로젝트 > 국립나주박물관 |
 | project-lotte.jpg | 프라임 아이스크림 캔들 | 프로젝트 > 롯데푸드 첫 사진 |
-| project-fan.jpg | 생일 이벤트 캔들 | 프로젝트 > 서현진 생일 캔들 |
-| teaching-2021.jpg | 출강 2021 | IMG_6034 |

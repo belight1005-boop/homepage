@@ -406,3 +406,13 @@ a { color: inherit; text-decoration: none; }
 .class-thumb .media.contain { background: #fff; border: 1px solid var(--line); }
 .class-thumb .media.contain img { object-fit: contain; }
 .class-card .work-desc { word-break: keep-all; }
+
+/* 제작 수량 안내 */
+.qty { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); margin-bottom: 48px; }
+.qty div { padding: 22px 24px 22px 0; display: grid; gap: 6px; }
+.qty div + div { padding-left: 24px; border-left: 1px solid var(--line); }
+.qty strong { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
+.qty span { font-size: 13px; color: var(--muted); word-break: keep-all; }
+@media (max-width: 760px) { .qty { grid-template-columns: 1fr; } .qty div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); } }
+.qty-note { font-size: 13px; color: var(--muted); margin: -32px 0 48px; word-break: keep-all; }
+@media (max-width: 1100px) and (min-width: 761px) { .qty { grid-template-columns: repeat(2, 1fr); } .qty div:nth-child(3) { padding-left: 0; border-left: 0; } .qty div:nth-child(n+3) { border-top: 1px solid var(--line); } }
