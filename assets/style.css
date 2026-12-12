@@ -393,3 +393,11 @@ a { color: inherit; text-decoration: none; }
 .press-img:hover img { transform: scale(1.02); }
 .press-img.contain { background: #fff; }
 .press-img.contain img { object-fit: contain; }
+
+/* 브랜드 슬로건 */
+.slogan { padding: clamp(96px, 13vw, 180px) 0; text-align: center; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.slogan .eyebrow { justify-content: center; }
+.slogan-text { font-family: var(--serif); font-weight: 500; font-size: clamp(26px, 4.2vw, 52px); line-height: 1.55; letter-spacing: -0.02em; margin: 28px 0 0; word-break: keep-all; }
+.slogan-mark { font-family: system-ui, -apple-system, "Segoe UI Symbol", sans-serif; font-size: 0.7em; color: var(--muted); }
+.slogan-sign { font-family: var(--serif); font-size: 14px; letter-spacing: 0.2em; color: var(--muted); margin: 36px 0 0; }
+.footer-slogan { font-family: var(--serif); font-size: 14px; color: var(--muted); margin: 14px 0 0; word-break: keep-all; }
