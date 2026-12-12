@@ -17,5 +17,3 @@
 | teaching-2023.jpg | 출강 2023 | IMG_5690 |
 | teaching-2022.jpg | 출강 2022 | IMG_0888 |
 | teaching-2021.jpg | 출강 2021 | IMG_6034 |
-| press-welcome.jpg | 웰컴저축은행 인터뷰 | 인터뷰 대표 이미지 |
-| press-primeherald.jpg | 프라임헤럴드 기사 | 기사 화면 캡처 |
