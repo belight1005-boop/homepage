@@ -446,3 +446,5 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 860px) { .steps.steps-5 { grid-template-columns: 1fr 1fr; row-gap: 32px; } .oem-grid { grid-template-columns: 1fr; } }
 @media (max-width: 420px) { .steps.steps-5 { grid-template-columns: 1fr; } }
 .profile-text .lead { max-width: 640px; }
+.nowrap { white-space: nowrap; }
+.page-head > .wrap > .lead { max-width: 660px; }
