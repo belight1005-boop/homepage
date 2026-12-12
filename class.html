@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Class — Be:Light 비라이트</title>
-  <meta name="description" content="비라이트 원데이 클래스, 캔들 · 조향 자격증 과정, 마스터 특강 안내">
+  <meta name="description" content="비라이트 원데이 클래스, 자격증 과정, 마스터 과정 안내">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,147 +31,37 @@
       <div class="wrap">
         <p class="eyebrow reveal">Class</p>
         <h1 class="display reveal">향을 배우는 시간.</h1>
-        <p class="lead reveal">하루 만에 완성하는 원데이 클래스부터 캔들 · 조향 자격증 과정, 실력을 한 단계 올리는 마스터 특강까지.<br>한국공방경영협회(KHMA) 본원이자 캔들 · 조향 자격증 전문 교육기관에서 배워보세요.</p>
+        <p class="lead reveal">하루 만에 완성하는 원데이 클래스부터 캔들 · 조향 자격증 과정, 실력을 한 단계 올리는 마스터 과정까지.<br>한국공방경영협회(KHMA) 본원이자 캔들 · 조향 자격증 전문 교육기관에서 배워보세요.</p>
       </div>
     </section>
 
-    <section class="section" id="classes" style="padding-top:0">
+    <section class="section" style="padding-top:0">
       <div class="wrap">
-        <div class="filters" role="group" aria-label="클래스 종류 필터">
-          <button class="filter is-active" data-filter="all">전체</button>
-          <button class="filter" data-filter="oneday">원데이 클래스</button>
-          <button class="filter" data-filter="cert">자격증 과정</button>
-          <button class="filter" data-filter="master">마스터 특강 · 수료증</button>
-        </div>
-
-        <!-- 클래스 하나 = <article> 하나. data-cat: oneday(원데이) / cert(자격증) / master(마스터 특강) -->
+        <nav class="subnav reveal" aria-label="클래스 분류">
+          <a href="/class" aria-current="page">전체</a>
+          <a href="/class-oneday">원데이 클래스</a>
+          <a href="/class-cert">자격증 과정</a>
+          <a href="/class-master">마스터 과정</a>
+        </nav>
         <div class="works three">
-          <article class="work class-card reveal" data-cat="oneday">
-            <a href="https://naver.me/5DH6A5Li" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-1"><img src="/assets/images/class-oneday.jpg" alt="원데이 클래스" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">원데이</span></div>
-            <h3 class="work-title" style="margin-top:10px">원데이 클래스</h3>
-            <p class="work-desc">캔들 · 향수 · 디퓨저를 하루에 완성하는 체험 클래스</p>
-            <a class="work-link" href="https://naver.me/5DH6A5Li" target="_blank" rel="noopener">예약하기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="cert">
-            <a href="https://blog.naver.com/belightcandle/224332700284" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-2"><img src="/assets/images/class-khma.jpg" alt="KHMA 공방운영교육지도사" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">자격증</span></div>
-            <h3 class="work-title" style="margin-top:10px">KHMA 공방운영교육지도사</h3>
-            <p class="work-desc">한국공방경영협회(KHMA) 본원 · 공방 창업과 운영 교육 지도사 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/224332700284" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="cert">
-            <a href="https://blog.naver.com/belightcandle/222972886314" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-3"><img src="/assets/images/class-kpia.jpg" alt="KPIA 조향사 자격증반" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">자격증</span></div>
-            <h3 class="work-title" style="margin-top:10px">KPIA 조향사 자격증반</h3>
-            <p class="work-desc">대한조향강사협회(KPIA) 조향사 자격 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/222972886314" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="cert">
-            <a href="https://blog.naver.com/belightcandle/223611786803" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-4"><img src="/assets/images/class-kpia-aroma.jpg" alt="KPIA 아로마 조향사 자격증반" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">자격증</span></div>
-            <h3 class="work-title" style="margin-top:10px">KPIA 아로마 조향사 자격증반</h3>
-            <p class="work-desc">대한조향강사협회(KPIA) 아로마 조향사 자격 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/223611786803" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="cert">
-            <a href="https://blog.naver.com/belightcandle/222273919056" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-5"><img src="/assets/images/class-kcca.jpg" alt="KCCA 캔들 자격증반" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">자격증</span></div>
-            <h3 class="work-title" style="margin-top:10px">KCCA 캔들 자격증반</h3>
-            <p class="work-desc">KCCA 캔들 자격 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/222273919056" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="cert">
-            <a href="https://blog.naver.com/belightcandle/222789625305" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-6"><img src="/assets/images/class-sdca.jpg" alt="SDCA 캔들 자격증반" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">자격증</span></div>
-            <h3 class="work-title" style="margin-top:10px">SDCA 캔들 자격증반</h3>
-            <p class="work-desc">SDCA 캔들 자격 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/222789625305" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="cert">
-            <a href="https://blog.naver.com/belightcandle/224352322809" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-1"><img src="/assets/images/class-cpka.jpg" alt="CPKA 북퍼퓨머 자격증 과정" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">자격증</span></div>
-            <h3 class="work-title" style="margin-top:10px">CPKA 북퍼퓨머 자격증 과정</h3>
-            <p class="work-desc">책 한 권의 이야기를 향으로 옮기는 북퍼퓨머 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/224352322809" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="master">
-            <a href="https://blog.naver.com/belightcandle/224445947666" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-2"><img src="/assets/images/class-herbal.jpg" alt="허벌브리즈프로젝트 수료증 과정" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">마스터 특강</span></div>
-            <h3 class="work-title" style="margin-top:10px">허벌브리즈프로젝트 수료증 과정</h3>
-            <p class="work-desc">허브와 천연 원료로 만드는 향 제품 수료 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/224445947666" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="master">
-            <a href="https://blog.naver.com/belightcandle/224205346623" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-3"><img src="/assets/images/class-scent-archive.jpg" alt="센트아카이브 아로마 케미컬 수료증 과정" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">마스터 특강</span></div>
-            <h3 class="work-title" style="margin-top:10px">센트아카이브 아로마 케미컬 수료증 과정</h3>
-            <p class="work-desc">조향에 쓰이는 아로마 케미컬을 깊이 있게 배우는 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/224205346623" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="master">
-            <a href="https://blog.naver.com/belightcandle/223331219693" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-4"><img src="/assets/images/class-pombti.jpg" alt="KCCA P.O.Mbti 조향 수료증 과정" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">마스터 특강</span></div>
-            <h3 class="work-title" style="margin-top:10px">KCCA P.O.Mbti 조향 수료증 과정</h3>
-            <p class="work-desc">성격 유형(MBTI)에 맞춘 향을 설계하는 조향 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/223331219693" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="master">
-            <a href="https://blog.naver.com/belightcandle/223860517005" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-5"><img src="/assets/images/class-flower.jpg" alt="리얼 플라워 캔들 수료증 과정" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">마스터 특강</span></div>
-            <h3 class="work-title" style="margin-top:10px">리얼 플라워 캔들 수료증 과정</h3>
-            <p class="work-desc">생화처럼 표현하는 플라워 캔들 수료 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/223860517005" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="master">
-            <a href="https://blog.naver.com/belightcandle/222916868169" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-6"><img src="/assets/images/class-dye.jpg" alt="SDCA 염료 레시피 수료증 과정" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">마스터 특강</span></div>
-            <h3 class="work-title" style="margin-top:10px">SDCA 염료 레시피 수료증 과정</h3>
-            <p class="work-desc">캔들 컬러를 원하는 대로 만드는 염료 레시피 과정</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/222916868169" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="master">
-            <a href="https://blog.naver.com/belightcandle/222631861841" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-1 contain"><img src="/assets/images/class-candle-cert.jpg" alt="캔들 인증 &amp; 신고 클래스" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">마스터 특강</span></div>
-            <h3 class="work-title" style="margin-top:10px">캔들 인증 &amp; 신고 클래스</h3>
-            <p class="work-desc">캔들 판매를 위한 안전 인증과 신고 절차 안내</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/222631861841" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
-          <article class="work class-card reveal" data-cat="master">
-            <a href="https://blog.naver.com/belightcandle/223523198574" target="_blank" rel="noopener">
-              <div class="work-thumb class-thumb"><div class="media ph-2"><img src="/assets/images/class-diffuser-cert.jpg" alt="디퓨저 인증 &amp; 신고 클래스" loading="lazy" onerror="this.remove()"></div></div>
-            </a>
-            <div class="tags" style="margin-top:18px"><span class="tag">마스터 특강</span></div>
-            <h3 class="work-title" style="margin-top:10px">디퓨저 인증 &amp; 신고 클래스</h3>
-            <p class="work-desc">디퓨저 판매를 위한 안전 인증과 신고 절차 안내</p>
-            <a class="work-link" href="https://blog.naver.com/belightcandle/223523198574" target="_blank" rel="noopener">자세히 보기 ↗</a>
-          </article>
+          <a class="work class-cat reveal" href="/class-oneday">
+            <div class="work-thumb class-thumb"><div class="media ph-1"><img src="/assets/images/class-oneday.jpg" alt="원데이 클래스" loading="lazy" onerror="this.remove()"></div></div>
+            <p class="class-cat-en">One-day Class</p>
+            <h3 class="work-title">원데이 클래스 <span class="arrow">→</span></h3>
+            <p class="work-desc">하루 만에 나만의 캔들 · 향수 · 디퓨저를 완성하는 체험 클래스</p>
+          </a>
+          <a class="work class-cat reveal" href="/class-cert">
+            <div class="work-thumb class-thumb"><div class="media ph-2"><img src="/assets/images/class-khma.jpg" alt="자격증 과정" loading="lazy" onerror="this.remove()"></div></div>
+            <p class="class-cat-en">Certificate Course</p>
+            <h3 class="work-title">자격증 과정 <span class="arrow">→</span></h3>
+            <p class="work-desc">KHMA · KPIA · KCCA · SDCA · CPKA 자격증 취득 과정</p>
+          </a>
+          <a class="work class-cat reveal" href="/class-master">
+            <div class="work-thumb class-thumb"><div class="media ph-3"><img src="/assets/images/class-scent-archive.jpg" alt="마스터 과정" loading="lazy" onerror="this.remove()"></div></div>
+            <p class="class-cat-en">Master Course</p>
+            <h3 class="work-title">마스터 과정 <span class="arrow">→</span></h3>
+            <p class="work-desc">실력을 한 단계 올리는 마스터 특강 · 수료증 과정</p>
+          </a>
         </div>
       </div>
     </section>

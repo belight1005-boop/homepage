@@ -7,7 +7,10 @@
 |---|---|---|
 | `index.html` | `/` | 홈 (히어로, 소개 요약, 대표 작업, 서비스, 문의 유도) |
 | `about.html` | `/about` | 소개 (철학, 숫자, 프로세스, 클라이언트) |
-| `class.html` | `/class` | 클래스 안내 (원데이 · 자격증 · 마스터 특강 필터) |
+| `class.html` | `/class` | 클래스 소개 (원데이 · 자격증 · 마스터 과정으로 연결) |
+| `class-oneday.html` | `/class-oneday` | 원데이 클래스 |
+| `class-cert.html` | `/class-cert` | 자격증 과정 |
+| `class-master.html` | `/class-master` | 마스터 과정 |
 | `works.html` | `/works` | 작업 목록 (카테고리 필터) |
 | `contact.html` | `/contact` | 연락처 + 문의 폼 |
 

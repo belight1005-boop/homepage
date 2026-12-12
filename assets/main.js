@@ -55,3 +55,8 @@ if (form) {
 
 // 푸터 연도
 document.querySelectorAll('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));
+
+// Class 하위 페이지에서도 메뉴의 Class 표시
+if (location.pathname.startsWith('/class')) {
+  document.querySelectorAll('.nav a[href="/class"]').forEach((a) => a.setAttribute('aria-current', 'page'));
+}
