@@ -18,10 +18,11 @@
 - **색감·여백:** `assets/style.css` 맨 위 `:root` 값만 바꾸면 사이트 전체에 적용됩니다.
 - **사진:** `assets/images/README.md`에 적힌 파일 이름대로 사진을 넣으면 자동으로 나타납니다.
 
-## 문의 폼 연결 (무료)
-1. https://formspree.io 가입 → New Form 생성
-2. 받은 폼 주소(`https://formspree.io/f/xxxxxxx`)로 `contact.html`의 `YOUR_FORM_ID` 부분을 교체
-3. 이제 문의가 가입한 이메일로 도착합니다.
+## 문의 폼 (FormSubmit, 무료 · 가입 없음)
+문의 폼은 [FormSubmit](https://formsubmit.co)을 통해 **belightcandle@naver.com** 으로 바로 전송됩니다.
+1. 사이트 배포 후, 문의 페이지에서 테스트 문의를 한 번 보냅니다.
+2. belightcandle@naver.com 으로 FormSubmit 인증 메일이 옵니다 → **Activate Form** 버튼 클릭 (최초 1회).
+3. 이후 모든 문의가 표 형태의 메일로 도착합니다. 받는 주소를 바꾸려면 `contact.html` 폼의 `action` 끝 이메일을 바꾸세요.
 
 ## 로컬 미리보기
 ```bash

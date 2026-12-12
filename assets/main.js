@@ -30,25 +30,30 @@ filters.forEach((f) => {
   });
 });
 
-// 문의 폼 전송 (Formspree)
+// 문의 폼 전송 (FormSubmit → belightcandle@naver.com)
 const form = document.querySelector('#contact-form');
 if (form) {
   const status = form.querySelector('.form-status');
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    if (form.action.includes('YOUR_FORM_ID')) {
-      status.textContent = '아직 폼 전송 주소가 연결되지 않았어요. README의 "문의 폼 연결"을 확인하세요.';
-      return;
-    }
     status.textContent = '보내는 중…';
+    const data = new FormData(form);
+    // 여러 개 고른 '분야'를 한 줄로 합치기
+    const fields = data.getAll('분야');
+    data.delete('분야');
+    data.append('분야', fields.length ? fields.join(', ') : '선택 안 함');
+    data.append('_replyto', data.get('email') || '');
     try {
-      const res = await fetch(form.action, {
-        method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' },
-      });
-      if (res.ok) { form.reset(); status.textContent = '문의가 접수되었습니다. 빠르게 연락드릴게요.'; }
-      else status.textContent = '전송에 실패했어요. 잠시 후 다시 시도해 주세요.';
+      const res = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      const json = await res.json().catch(() => ({}));
+      if (res.ok && String(json.success) === 'true') {
+        form.reset();
+        status.textContent = '문의가 접수되었습니다. 빠르게 연락드릴게요.';
+      } else {
+        status.textContent = '전송에 실패했어요. 잠시 후 다시 시도하시거나 belightcandle@naver.com 으로 메일 주세요.';
+      }
     } catch {
-      status.textContent = '네트워크 오류가 발생했어요. 잠시 후 다시 시도해 주세요.';
+      status.textContent = '네트워크 오류가 발생했어요. 잠시 후 다시 시도하시거나 belightcandle@naver.com 으로 메일 주세요.';
     }
   });
 }
