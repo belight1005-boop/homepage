@@ -562,3 +562,6 @@ a { color: inherit; text-decoration: none; }
 .scope-note b { margin-right: 12px; }
 @media (max-width: 760px) { .scope-grid { grid-template-columns: 1fr; gap: 40px; } .scope-note b { display: block; margin: 0 0 4px; } }
 .oem-note { margin: 28px 0 0; padding-top: 20px; border-top: 1px solid #ddd; font-size: 14px; color: var(--muted); word-break: keep-all; }
+.svc-head b { color: var(--ink); font-weight: 600; }
+.venues { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.venues li { font-size: 12px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; }
