@@ -1,4 +1,4 @@
-# BELIGHT 홈페이지
+# Be:Light 비라이트 홈페이지
 
 포트폴리오 · 브랜드 소개 · 고객 문의를 위한 정적 홈페이지입니다. 빌드 과정 없이 HTML/CSS/JS만으로 동작합니다.
 
@@ -12,9 +12,7 @@
 
 ## 수정하는 곳
 - **색감·여백:** `assets/style.css` 맨 위 `:root` 값만 바꾸면 사이트 전체에 적용됩니다.
-- **브랜드명:** 각 HTML의 `BELIGHT`, `hello@example.com` 등 임시 문구를 바꿔주세요.
-- **작업 이미지:** `assets/` 폴더에 이미지를 넣고 `<div class="ph-1"></div>`를
-  `<img src="/assets/파일명.jpg" alt="설명" style="width:100%;height:100%;object-fit:cover">`로 바꿉니다.
+- **사진:** `assets/images/README.md`에 적힌 파일 이름대로 사진을 넣으면 자동으로 나타납니다.
 
 ## 문의 폼 연결 (무료)
 1. https://formspree.io 가입 → New Form 생성

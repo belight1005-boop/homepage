@@ -25,7 +25,7 @@ filters.forEach((f) => {
     f.classList.add('is-active');
     const cat = f.dataset.filter;
     document.querySelectorAll('.works .work').forEach((w) => {
-      w.classList.toggle('is-hidden', cat !== 'all' && w.dataset.cat !== cat);
+      w.classList.toggle('is-hidden', cat !== 'all' && !(w.dataset.cat || '').split(' ').includes(cat));
     });
   });
 });

@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact — BELIGHT</title>
-  <meta name="description" content="BELIGHT 프로젝트 문의">
+  <title>Contact — Be:Light 비라이트</title>
+  <meta name="description" content="비라이트 클래스, 출강, 자격증반, 제품 제작 문의">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <header class="header">
     <div class="wrap">
-      <a href="/" class="logo">BELIGHT</a>
+      <a href="/" class="logo">Be:Light</a>
       <nav class="nav" aria-label="주 메뉴">
         <a href="/">Home</a>
         <a href="/about">About</a>
@@ -26,8 +26,8 @@
     <section class="page-head">
       <div class="wrap">
         <p class="eyebrow reveal">Contact</p>
-        <h1 class="display reveal">프로젝트 문의</h1>
-        <p class="lead reveal">아래 양식을 남겨주시면 영업일 기준 2일 이내에 답변드립니다.</p>
+        <h1 class="display reveal">문의하기</h1>
+        <p class="lead reveal">원데이 클래스, 단체 수업 · 출강, 자격증반, 브랜드 제품 제작 모두 편하게 문의해 주세요.</p>
       </div>
     </section>
 
@@ -35,11 +35,15 @@
       <div class="wrap contact-grid">
         <aside class="info reveal">
           <dl>
-            <dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
-            <dt>Phone</dt><dd>010-0000-0000</dd>
-            <dt>Studio</dt><dd>서울특별시 OO구 OO로 00</dd>
-            <dt>Hours</dt><dd>평일 10:00 – 18:00</dd>
+            <dt>Studio</dt><dd>비라이트 캔들&amp;향수공방<br>서울시 용산구 두텁바위로43 202호</dd>
+            <dt>Phone</dt><dd><a href="tel:050713535411">0507-1353-5411</a></dd>
+            <dt>Email</dt><dd><a href="mailto:belightcandle@naver.com">belightcandle@naver.com</a></dd>
+            <dt>SNS</dt><dd><a href="https://www.instagram.com/be_light_official/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@be_light" target="_blank" rel="noopener">YouTube</a> · <a href="https://blog.naver.com/belightcandle" target="_blank" rel="noopener">Naver Blog</a></dd>
           </dl>
+          <div class="alt-contact">
+            네이버 폼으로도 문의를 받고 있어요.
+            <div><a class="btn" href="https://naver.me/F7CW50Am" target="_blank" rel="noopener">네이버 폼으로 문의 <span class="arrow">↗</span></a></div>
+          </div>
         </aside>
 
         <!-- Formspree 폼 ID로 YOUR_FORM_ID 를 바꾸면 메일로 문의가 도착합니다 (README 참고) -->
@@ -47,28 +51,20 @@
           <div class="field full">
             <label>문의 분야</label>
             <div class="chips">
-              <input type="checkbox" id="t1" name="분야" value="Branding"><label for="t1">Branding</label>
-              <input type="checkbox" id="t2" name="분야" value="Space"><label for="t2">Space</label>
-              <input type="checkbox" id="t3" name="분야" value="Content"><label for="t3">Content</label>
-              <input type="checkbox" id="t4" name="분야" value="기타"><label for="t4">기타</label>
+              <input type="checkbox" id="t1" name="분야" value="원데이 클래스"><label for="t1">원데이 클래스</label>
+              <input type="checkbox" id="t2" name="분야" value="단체 수업·출강"><label for="t2">단체 수업 · 출강</label>
+              <input type="checkbox" id="t3" name="분야" value="자격증반"><label for="t3">자격증반</label>
+              <input type="checkbox" id="t4" name="분야" value="제품 제작"><label for="t4">제품 제작</label>
+              <input type="checkbox" id="t5" name="분야" value="기타"><label for="t5">기타</label>
             </div>
           </div>
           <div class="field"><label for="name">이름 *</label><input id="name" name="이름" required autocomplete="name"></div>
-          <div class="field"><label for="company">회사 / 브랜드명</label><input id="company" name="회사" autocomplete="organization"></div>
+          <div class="field"><label for="company">기관 / 회사명</label><input id="company" name="기관" autocomplete="organization"></div>
           <div class="field"><label for="email">이메일 *</label><input id="email" type="email" name="email" required autocomplete="email"></div>
-          <div class="field"><label for="phone">연락처</label><input id="phone" type="tel" name="연락처" autocomplete="tel"></div>
-          <div class="field full">
-            <label for="budget">예산</label>
-            <select id="budget" name="예산">
-              <option value="">선택해 주세요</option>
-              <option>500만원 미만</option>
-              <option>500만 – 1,000만원</option>
-              <option>1,000만 – 3,000만원</option>
-              <option>3,000만원 이상</option>
-              <option>미정</option>
-            </select>
-          </div>
-          <div class="field full"><label for="msg">프로젝트 내용 *</label><textarea id="msg" name="내용" required placeholder="프로젝트 배경, 일정, 참고 자료 등을 자유롭게 적어주세요."></textarea></div>
+          <div class="field"><label for="phone">연락처 *</label><input id="phone" type="tel" name="연락처" required autocomplete="tel"></div>
+          <div class="field"><label for="people">예상 인원</label><input id="people" name="인원" placeholder="예: 20명"></div>
+          <div class="field"><label for="date">희망 일정</label><input id="date" name="일정" placeholder="예: 3월 중순 평일 오후"></div>
+          <div class="field full"><label for="msg">문의 내용 *</label><textarea id="msg" name="내용" required placeholder="원하시는 클래스 아이템, 장소(공방 / 출강), 제작 수량 등을 자유롭게 적어주세요."></textarea></div>
           <label class="agree full"><input type="checkbox" required> 개인정보 수집 및 이용에 동의합니다.</label>
           <div class="full"><button type="submit" class="btn btn-solid">문의 보내기 <span class="arrow">→</span></button></div>
           <p class="form-status full" role="status" aria-live="polite"></p>
@@ -80,15 +76,15 @@
   <footer class="footer">
     <div class="wrap">
       <div class="footer-top">
-        <p class="footer-big">BELIGHT</p>
+        <p class="footer-big">Be:Light</p>
         <div class="footer-links">
           <div><span>Menu</span><a href="/about">About</a><a href="/works">Works</a><a href="/contact">Contact</a></div>
-          <div><span>Follow</span><a href="#">Instagram</a><a href="#">Behance</a></div>
+          <div><span>Follow</span><a href="https://www.instagram.com/be_light_official/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@be_light" target="_blank" rel="noopener">YouTube</a><a href="https://blog.naver.com/belightcandle" target="_blank" rel="noopener">Naver Blog</a></div>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span data-year></span> BELIGHT. All rights reserved.</span>
-        <span>hello@example.com</span>
+        <span>비라이트 캔들&amp;향수공방 · 서울시 용산구 두텁바위로43 202호 · 0507-1353-5411</span>
+        <span>© <span data-year></span> Be:Light</span>
       </div>
     </div>
   </footer>
