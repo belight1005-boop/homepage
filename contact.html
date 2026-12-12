@@ -6,6 +6,9 @@
   <title>Contact — Be:Light 비라이트</title>
   <meta name="description" content="비라이트 클래스, 출강, 자격증반, 제품 제작 문의">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600&display=swap">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
@@ -27,7 +30,7 @@
       <div class="wrap">
         <p class="eyebrow reveal">Contact</p>
         <h1 class="display reveal">문의하기</h1>
-        <p class="lead reveal">원데이 클래스, 단체 수업 · 출강, 자격증반, 브랜드 제품 제작 모두 편하게 문의해 주세요.</p>
+        <p class="lead reveal">클래스, 출강 · 단체 수업, 브랜드 향 개발, 향기 굿즈 개발 문의를 남겨주세요. 확인 후 빠르게 연락드립니다.</p>
       </div>
     </section>
 
@@ -51,10 +54,10 @@
           <div class="field full">
             <label>문의 분야</label>
             <div class="chips">
-              <input type="checkbox" id="t1" name="분야" value="원데이 클래스"><label for="t1">원데이 클래스</label>
-              <input type="checkbox" id="t2" name="분야" value="단체 수업·출강"><label for="t2">단체 수업 · 출강</label>
-              <input type="checkbox" id="t3" name="분야" value="자격증반"><label for="t3">자격증반</label>
-              <input type="checkbox" id="t4" name="분야" value="제품 제작"><label for="t4">제품 제작</label>
+              <input type="checkbox" id="t1" name="분야" value="클래스"><label for="t1">클래스</label>
+              <input type="checkbox" id="t2" name="분야" value="출강·단체 수업"><label for="t2">출강 · 단체 수업</label>
+              <input type="checkbox" id="t3" name="분야" value="브랜드 향 개발"><label for="t3">브랜드 향 개발</label>
+              <input type="checkbox" id="t4" name="분야" value="향기 굿즈 개발"><label for="t4">향기 굿즈 개발</label>
               <input type="checkbox" id="t5" name="분야" value="기타"><label for="t5">기타</label>
             </div>
           </div>
@@ -62,9 +65,9 @@
           <div class="field"><label for="company">기관 / 회사명</label><input id="company" name="기관" autocomplete="organization"></div>
           <div class="field"><label for="email">이메일 *</label><input id="email" type="email" name="email" required autocomplete="email"></div>
           <div class="field"><label for="phone">연락처 *</label><input id="phone" type="tel" name="연락처" required autocomplete="tel"></div>
-          <div class="field"><label for="people">예상 인원</label><input id="people" name="인원" placeholder="예: 20명"></div>
+          <div class="field"><label for="people">인원 / 수량</label><input id="people" name="인원_수량" placeholder="예: 20명 / 캔들 300개"></div>
           <div class="field"><label for="date">희망 일정</label><input id="date" name="일정" placeholder="예: 3월 중순 평일 오후"></div>
-          <div class="field full"><label for="msg">문의 내용 *</label><textarea id="msg" name="내용" required placeholder="원하시는 클래스 아이템, 장소(공방 / 출강), 제작 수량 등을 자유롭게 적어주세요."></textarea></div>
+          <div class="field full"><label for="msg">문의 내용 *</label><textarea id="msg" name="내용" required placeholder="목적, 원하시는 아이템, 장소(공방 / 출강), 제작 수량, 예산 등을 자유롭게 적어주세요."></textarea></div>
           <label class="agree full"><input type="checkbox" required> 개인정보 수집 및 이용에 동의합니다.</label>
           <div class="full"><button type="submit" class="btn btn-solid">문의 보내기 <span class="arrow">→</span></button></div>
           <p class="form-status full" role="status" aria-live="polite"></p>

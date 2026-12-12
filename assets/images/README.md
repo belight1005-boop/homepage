@@ -12,8 +12,6 @@
 | project-naju.jpg | 나주석등 캔들 | 프로젝트 > 국립나주박물관 |
 | project-lotte.jpg | 프라임 아이스크림 캔들 | 프로젝트 > 롯데푸드 첫 사진 |
 | project-fan.jpg | 생일 이벤트 캔들 | 프로젝트 > 서현진 생일 캔들 |
-| book-bible.jpg | 공방 창업 바이블 표지 | Publications 첫 번째 |
-| book-guide.jpg | 조향 클래스 가이드북 | Publications 두 번째 |
 | exhibition.jpg | 향 전시 | 향 전시 아래 첫 사진 (IMG_2448) |
 | teaching-2026.jpg | 출강 2026 | 2026 옆 사진 (람보 수업) |
 | teaching-2025.jpg | 출강 2025 | 2025 위 사진 (IMG_1639) |
