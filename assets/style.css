@@ -628,3 +628,4 @@ a { color: inherit; text-decoration: none; }
 .vh-cards .no-img > span { display: none; }
 @media (max-width: 1000px) { .vh-items.vh-cards { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 600px) { .vh-items.vh-cards { grid-template-columns: 1fr 1fr; gap: 12px; } }
+@media (max-width: 860px) { .academy-side div { align-content: start; } .academy-side strong { font-size: clamp(18px, 5vw, 24px); word-break: keep-all; } }
