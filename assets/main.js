@@ -44,7 +44,10 @@ if (form) {
     data.append('분야', fields.length ? fields.join(', ') : '선택 안 함');
     data.append('_replyto', data.get('email') || '');
     try {
-      const res = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 20000);
+      const res = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' }, signal: ctrl.signal });
+      clearTimeout(timer);
       const json = await res.json().catch(() => ({}));
       if (res.ok && String(json.success) === 'true') {
         form.reset();
@@ -53,7 +56,7 @@ if (form) {
         status.textContent = '전송에 실패했어요. 잠시 후 다시 시도하시거나 belightcandle@naver.com 으로 메일 주세요.';
       }
     } catch {
-      status.textContent = '네트워크 오류가 발생했어요. 잠시 후 다시 시도하시거나 belightcandle@naver.com 으로 메일 주세요.';
+      status.textContent = '전송이 지연되고 있어요. 네이버 톡톡이나 belightcandle@naver.com 으로 문의해 주세요.';
     }
   });
 }
