@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://belightscent.kr/sitemap.xml
+Sitemap: https://www.belightscent.kr/sitemap.xml
