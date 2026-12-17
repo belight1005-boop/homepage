@@ -30,7 +30,7 @@ filters.forEach((f) => {
   });
 });
 
-// 문의 폼 전송 (FormSubmit → belightcandle@naver.com)
+// 문의 폼 전송 (Web3Forms → belightcandle@naver.com)
 const form = document.querySelector('#contact-form');
 if (form) {
   const status = form.querySelector('.form-status');
@@ -42,7 +42,8 @@ if (form) {
     const fields = data.getAll('분야');
     data.delete('분야');
     data.append('분야', fields.length ? fields.join(', ') : '선택 안 함');
-    data.append('_replyto', data.get('email') || '');
+    if (data.get('botcheck')) return;
+    data.delete('botcheck');
     try {
       const ctrl = new AbortController();
       const timer = setTimeout(() => ctrl.abort(), 20000);
